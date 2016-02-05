@@ -1,3 +1,5 @@
+![Ecommerce Special: Turn Valentine Day into a High Performing Sales Day](https://scontent-sin1-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/12688226_488120641388952_7038248326722530467_n.jpg?oh=fcab80baec2cf46f6a21585827c78680&oe=57716192)
+
 **Valentine: “Holiday of LOVE”, St. Valentine’s Day.** Like Christmas, Easter, Halloween, New Year’s and other holidays of this world, Valentine’s Day is another important day which is celebrate in many countries around the world.
 Valentine comes from the Latin Valentinus, which derives from valens—“to be strong, powerful and mighty.” 
 The origins of Valentine's Day are murky. We do know that the ancient Romans celebrated the feast of Lupercalia, a spring festival, on the 15th of February. With the introduction of Christianity, the holiday moved to the 14th of February--the saint day that celebrated several early Christian martyrs named Valentine.
